@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Thank You | Tiny Steps Care</title>
+<meta name="robots" content="noindex" />
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: { primary: { DEFAULT: '#4F8EF7', dark: '#3A73D6' }, secondary: '#8EC5FF', accent: '#FFB6C1', canvas: '#F9FCFF', ink: '#1F2937' },
+        fontFamily: { display: ['Poppins','sans-serif'], body: ['Nunito','sans-serif'] },
+        boxShadow: { soft: '0 10px 40px -10px rgba(79,142,247,0.25)' },
+      }
+    }
+  };
+</script>
+<style>body{font-family:'Nunito',sans-serif;}</style>
+</head>
+<body class="bg-canvas text-ink min-h-screen flex items-center justify-center px-5">
+  <div class="max-w-lg w-full bg-white rounded-4xl shadow-soft p-10 text-center">
+    <div class="w-16 h-16 rounded-full bg-primary/10 text-primary text-3xl flex items-center justify-center mx-auto">✓</div>
+    <h1 class="font-display font-bold text-2xl mt-6">Thank you for reaching out!</h1>
+    <p class="text-ink/60 mt-3 leading-relaxed">Your enquiry has been received. Our team will call you within 30 minutes to help you find the right caregiver for your family.</p>
+    <a href="index.html" class="inline-block mt-8 rounded-full bg-primary text-white font-display font-semibold px-7 py-3.5 shadow-soft hover:bg-primary-dark transition-all">Back to Home</a>
+  </div>
+</body>
+</html>

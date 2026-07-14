@@ -1,0 +1,823 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Baby Care Services | Professional Baby Care &amp; Trusted Nanny Services</title>
+<meta name="description" content="Tiny Steps Care provides verified, trained and background-checked nannies and baby care experts at your home. Safe, loving, professional childcare across your city, 24x7." />
+<meta name="keywords" content="baby care services, nanny services, newborn care, night nanny, full time nanny, part time nanny, verified nanny, home baby care, professional childcare" />
+<link rel="canonical" href="https://www.tinystepscare.example/" />
+
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Tiny Steps Care | Professional Baby Care & Trusted Nanny Services" />
+<meta property="og:description" content="Verified, trained caregivers providing safe, loving and professional childcare at your home. Book a free consultation today." />
+<meta property="og:image" content="https://images.unsplash.com/photo-1519689680058-324335c77eba?w=1200&auto=format&fit=crop&q=80" />
+<meta property="og:url" content="https://www.tinystepscare.example/" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          primary: { DEFAULT: '#23B1B3', dark: '#3A73D6' },
+          secondary: '#8EC5FF',
+          accent: '#FFB6C1',
+          canvas: '#F9FCFF',
+          ink: '#1F2937',
+          mist: '#F5F7FA',
+        },
+        // #4F8EF7
+        fontFamily: {
+          display: ['Poppins', 'sans-serif'],
+          body: ['Nunito', 'sans-serif'],
+        },
+        boxShadow: {
+          soft: '0 10px 40px -10px rgba(79,142,247,0.25)',
+          card: '0 8px 30px -8px rgba(31,41,55,0.12)',
+          lift: '0 20px 45px -12px rgba(79,142,247,0.35)',
+        },
+        borderRadius: {
+          '4xl': '2rem',
+        },
+      },
+    },
+  };
+</script>
+
+<style>
+  :root{ scroll-behavior: smooth; }
+  html{ scroll-behavior: smooth; }
+  body{ font-family: 'Nunito', sans-serif; color:#1F2937; background:#F9FCFF; }
+  h1,h2,h3,h4,.font-display{ font-family: 'Poppins', sans-serif; }
+
+  /* Fade in on scroll */
+  .reveal{ opacity:0; transform: translateY(24px); transition: opacity .7s ease, transform .7s ease; }
+  .reveal.in{ opacity:1; transform: translateY(0); }
+
+  /* Gradient blob background */
+  .blob{ position:absolute; filter: blur(60px); border-radius:9999px; opacity:.55; z-index:0; }
+
+  /* Glass card */
+  .glass{
+    background: rgba(255,255,255,0.65);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border: 1px solid rgba(255,255,255,0.6);
+  }
+
+  /* Card lift */
+  .lift-card{ transition: transform .35s ease, box-shadow .35s ease; }
+  .lift-card:hover{ transform: translateY(-8px); box-shadow: 0 20px 45px -12px rgba(79,142,247,0.35); }
+
+  /* Custom scrollbar accent for select */
+  select{ appearance:none; -webkit-appearance:none; }
+
+  /* Floating pulse ring */
+  .pulse-ring::before{
+    content:""; position:absolute; inset:-6px; border-radius:9999px;
+    border:2px solid rgba(79,142,247,0.55);
+    animation: pulseRing 2.2s ease-out infinite;
+  }
+  @keyframes pulseRing{
+    0%{ transform:scale(0.9); opacity:.9; }
+    80%{ transform:scale(1.6); opacity:0; }
+    100%{ opacity:0; }
+  }
+
+  /* Accordion chevron */
+  .acc-btn[aria-expanded="true"] .chev{ transform: rotate(180deg); }
+  .chev{ transition: transform .3s ease; }
+  .acc-panel{ max-height:0; overflow:hidden; transition: max-height .4s ease; }
+
+  /* Star rating */
+  .stars{ color:#FFB648; letter-spacing:2px; }
+
+  /* Nav underline */
+  .nav-link{ position:relative; }
+  .nav-link::after{
+    content:""; position:absolute; left:0; bottom:-4px; width:0; height:2px; background:#4F8EF7;
+    transition: width .3s ease;
+  }
+  .nav-link:hover::after{ width:100%; }
+
+  @media (prefers-reduced-motion: reduce){
+    .reveal{ transition:none; opacity:1; transform:none; }
+    .pulse-ring::before{ animation:none; }
+  }
+
+  /* ---- Signature visual language ---- */
+  /* Organic blob-mask for photos, giving them a hand-shaped, non-rectangular feel */
+  .blob-img{ border-radius: 42% 58% 65% 35% / 45% 40% 60% 55%; }
+  .blob-img-alt{ border-radius: 62% 38% 40% 60% / 40% 45% 55% 60%; }
+
+  /* Soft dot-grid texture used behind hero + CTA for depth without noise */
+  .dot-grid{
+    background-image: radial-gradient(rgba(79,142,247,0.35) 1.5px, transparent 1.5px);
+    background-size: 20px 20px;
+  }
+  .dot-grid-light{
+    background-image: radial-gradient(rgba(255,255,255,0.5) 1.5px, transparent 1.5px);
+    background-size: 20px 20px;
+  }
+
+  /* Gradient keyword treatment for headline emphasis */
+  .grad-text{
+    background: linear-gradient(100deg, #4F8EF7 10%, #8EC5FF 55%, #FFB6C1 100%);
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+
+  /* Eyebrow label with a short accent dash — used consistently across every section intro */
+  .eyebrow{ display:inline-flex; align-items:center; gap:.6rem; }
+  .eyebrow::before{ content:""; width:24px; height:3px; border-radius:2px; background:#4F8EF7; display:inline-block; }
+
+  /* Icon badges rotate/scale playfully on card hover */
+  .icon-badge{ transition: transform .4s cubic-bezier(.34,1.56,.64,1); }
+  .lift-card:hover .icon-badge{ transform: rotate(-10deg) scale(1.12); }
+
+  /* Rotated polaroid-style accent photo */
+  .polaroid{ transform: rotate(-6deg); transition: transform .4s ease; }
+  .polaroid:hover{ transform: rotate(-2deg) scale(1.03); }
+
+  /* Big decorative quote mark for testimonial cards */
+  .quote-mark{ font-family: 'Poppins', serif; line-height:1; }
+</style>
+</head>
+
+<body class="bg-canvas text-ink antialiased">
+
+<!-- ===================== NAVBAR ===================== -->
+<header class="sticky top-0 z-40 bg-canvas/80 backdrop-blur-md border-b border-slate-100">
+  <div class="max-w-7xl mx-auto px-5 md:px-8 flex items-center justify-between h-20">
+    <a href="#home" class="flex items-center gap-2">
+      <img src="https://thebabycareservices.com/wp-content/uploads/2025/12/babycareservice-logo.png" class="w-32" alt="">
+    </a>
+    <nav class="hidden lg:flex items-center gap-8 font-display text-sm font-medium text-ink/80">
+      <a href="#about" class="nav-link">About</a>
+      <a href="#services" class="nav-link">Services</a>
+      <a href="#why" class="nav-link">Why Us</a>
+      <a href="#process" class="nav-link">Process</a>
+      <a href="#testimonials" class="nav-link">Stories</a>
+      <a href="#faq" class="nav-link">FAQ</a>
+    </nav>
+    <div class="flex items-center gap-3">
+      <a href="tel:+919999999999" class="hidden sm:inline-flex items-center gap-2 text-sm font-display font-semibold text-primary-dark">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        +91 9560476583
+      </a>
+      <a href="#contact" class="hidden sm:inline-flex rounded-full bg-primary text-white font-display font-semibold text-sm px-5 py-2.5 shadow-soft hover:bg-primary-dark hover:shadow-lift transition-all">Book Free Consultation</a>
+      <button id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu"
+        class="lg:hidden w-10 h-10 rounded-xl border border-slate-200 flex items-center justify-center shrink-0">
+        <svg id="iconOpen" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        <svg id="iconClose" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" class="hidden"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile menu panel -->
+  <div id="mobileMenu" class="lg:hidden hidden border-t border-slate-100 bg-canvas">
+    <nav class="max-w-7xl mx-auto px-5 py-5 flex flex-col gap-1 font-display text-sm font-medium text-ink/80">
+      <a href="#about" class="mobile-nav-link py-2.5 border-b border-slate-100">About</a>
+      <a href="#services" class="mobile-nav-link py-2.5 border-b border-slate-100">Services</a>
+      <a href="#why" class="mobile-nav-link py-2.5 border-b border-slate-100">Why Us</a>
+      <a href="#process" class="mobile-nav-link py-2.5 border-b border-slate-100">Process</a>
+      <a href="#testimonials" class="mobile-nav-link py-2.5 border-b border-slate-100">Stories</a>
+      <a href="#faq" class="mobile-nav-link py-2.5 border-b border-slate-100">FAQ</a>
+      <a href="tel:+919999999999" class="mobile-nav-link py-2.5 border-b border-slate-100 text-primary-dark font-semibold">Call Now: +91 99999 99999</a>
+      <a href="#contact" class="mobile-nav-link mt-3 text-center rounded-full bg-primary text-white font-semibold px-5 py-3 shadow-soft">Book Free Consultation</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ===================== HERO ===================== -->
+<section id="home" class="relative overflow-hidden pt-14 pb-24 md:pt-20 md:pb-32">
+  <div class="blob w-[420px] h-[420px] bg-secondary/50 -top-24 -left-24"></div>
+  <div class="blob w-[380px] h-[380px] bg-accent/40 top-40 -right-24"></div>
+  <div class="dot-grid absolute inset-0 opacity-40 [mask-image:radial-gradient(ellipse_60%_50%_at_30%_20%,black,transparent)]"></div>
+
+  <div class="relative z-10 max-w-7xl mx-auto px-5 md:px-8 grid lg:grid-cols-2 gap-14 items-center">
+    <!-- Left -->
+    <div class="reveal">
+      <span class="inline-flex items-center gap-2 bg-white/80 border border-primary/15 text-primary-dark font-display text-xs font-semibold px-4 py-1.5 rounded-full shadow-card">
+        <span class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse"></span>
+        Trusted since 2014 &middot; 500+ families
+      </span>
+      <h1 class="font-display font-bold text-4xl sm:text-5xl lg:text-[3.5rem] leading-[1.08] tracking-tight mt-6 text-ink">
+        Professional Baby Care &amp;
+        <span class="grad-text">Trusted Nanny</span> Services
+      </h1>
+      <p class="mt-6 text-lg text-ink/70 max-w-xl leading-relaxed">
+        Experienced and verified caregivers providing safe, loving and professional childcare at your home &mdash; so you can go to work, rest, or simply breathe.
+      </p>
+
+      <ul class="mt-8 grid grid-cols-2 gap-4 max-w-md">
+        <li class="flex items-center gap-2 font-display text-sm font-semibold text-ink/80">
+          <span class="w-6 h-6 rounded-full bg-primary/10 text-primary flex items-center justify-center shrink-0">✓</span>
+          Verified Nannies
+        </li>
+        <li class="flex items-center gap-2 font-display text-sm font-semibold text-ink/80">
+          <span class="w-6 h-6 rounded-full bg-primary/10 text-primary flex items-center justify-center shrink-0">✓</span>
+          Trained Care Experts
+        </li>
+        <li class="flex items-center gap-2 font-display text-sm font-semibold text-ink/80">
+          <span class="w-6 h-6 rounded-full bg-primary/10 text-primary flex items-center justify-center shrink-0">✓</span>
+          Emergency Support
+        </li>
+        <li class="flex items-center gap-2 font-display text-sm font-semibold text-ink/80">
+          <span class="w-6 h-6 rounded-full bg-primary/10 text-primary flex items-center justify-center shrink-0">✓</span>
+          Affordable Packages
+        </li>
+      </ul>
+
+      <div class="mt-9 flex flex-wrap items-center gap-4">
+        <a href="#contact" class="inline-flex items-center gap-2 rounded-full bg-primary text-white font-display font-semibold px-7 py-3.5 shadow-soft hover:bg-primary-dark hover:shadow-lift hover:-translate-y-0.5 transition-all">
+          Book Free Consultation
+        </a>
+        <a href="tel:+919999999999" class="inline-flex items-center gap-2 rounded-full bg-white text-ink font-display font-semibold px-7 py-3.5 border border-slate-200 shadow-card hover:border-primary/40 hover:text-primary-dark transition-all">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          Call Now
+        </a>
+      </div>
+
+      <!-- Floating polaroid accent + avatar stack -->
+      <div class="hidden sm:flex items-end gap-5 mt-12">
+        <div class="polaroid bg-white p-2 pb-3 rounded-2xl shadow-lift w-36">
+          <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?w=300&auto=format&fit=crop&q=80" alt="Caregiver smiling with a baby" class="blob-img-alt w-full h-28 object-cover" />
+          <p class="font-display text-[11px] font-semibold text-center text-ink/60 mt-2">Real caregivers, real trust</p>
+        </div>
+        <div class="pb-2 reveal">
+          <div class="flex -space-x-3">
+            <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=100&auto=format&fit=crop&q=80" class="w-9 h-9 rounded-full border-2 border-white object-cover" alt="Happy parent" />
+            <img src="https://images.unsplash.com/photo-1590212151175-e58edd96185b?w=100&auto=format&fit=crop&q=80" class="w-9 h-9 rounded-full border-2 border-white object-cover" alt="Happy parent" />
+            <img src="https://images.unsplash.com/photo-1622290291165-b17c3e73bff8?w=100&auto=format&fit=crop&q=80" class="w-9 h-9 rounded-full border-2 border-white object-cover" alt="Happy parent" />
+            <span class="w-9 h-9 rounded-full border-2 border-white bg-primary text-white text-[10px] font-display font-bold flex items-center justify-center">500+</span>
+          </div>
+          <p class="text-xs font-display font-semibold text-ink/60 mt-2">joined this month</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right: Enquiry Form -->
+    <div class="reveal" id="contact">
+        <img src="https://wordpress.vecurosoft.com/knirpse/wp-content/uploads/2023/12/letter.png" alt="">
+      <div class="relative">
+        <div class="absolute -inset-4 rounded-4xl bg-gradient-to-br from-primary/20 to-accent/20 blur-2xl"></div>
+        <div class="relative glass rounded-4xl shadow-lift p-7 sm:p-9">
+          <h3 class="font-display font-bold text-xl text-ink">Get a Free Consultation</h3>
+          <p class="text-sm text-ink/60 mt-1 mb-6">Tell us what you need &mdash; we’ll call you within 30 minutes.</p>
+
+          <form action="send-mail.php" method="POST" class="space-y-4">
+            <div>
+              <label class="block text-xs font-display font-semibold text-ink/70 mb-1.5" for="name">Name</label>
+              <input required id="name" name="name" type="text" placeholder="Your full name"
+                class="w-full rounded-xl border border-slate-200 bg-white/80 px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary transition" />
+            </div>
+            <div class="grid grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs font-display font-semibold text-ink/70 mb-1.5" for="phone">Phone Number</label>
+                <input required id="phone" name="phone" type="tel" placeholder="+91 98765 43210"
+                  class="w-full rounded-xl border border-slate-200 bg-white/80 px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary transition" />
+              </div>
+              <div>
+                <label class="block text-xs font-display font-semibold text-ink/70 mb-1.5" for="city">City</label>
+                <input required id="city" name="city" type="text" placeholder="Your city"
+                  class="w-full rounded-xl border border-slate-200 bg-white/80 px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary transition" />
+              </div>
+            </div>
+            <div>
+              <label class="block text-xs font-display font-semibold text-ink/70 mb-1.5" for="email">Email</label>
+              <input required id="email" name="email" type="email" placeholder="you@example.com"
+                class="w-full rounded-xl border border-slate-200 bg-white/80 px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary transition" />
+            </div>
+            <div>
+              <label class="block text-xs font-display font-semibold text-ink/70 mb-1.5" for="service">Service Required</label>
+              <select required id="service" name="service"
+                class="w-full rounded-xl border border-slate-200 bg-white/80 px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary transition">
+                <option value="" disabled selected>Choose a service</option>
+                <option>Infant Care</option>
+                <option>Newborn Care</option>
+                <option>Full Time Nanny</option>
+                <option>Part Time Nanny</option>
+                <option>Elder Child Care</option>
+                <option>Night Care</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-xs font-display font-semibold text-ink/70 mb-1.5" for="message">Message</label>
+              <textarea id="message" name="message" rows="3" placeholder="Tell us about your requirement..."
+                class="w-full rounded-xl border border-slate-200 bg-white/80 px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary transition resize-none"></textarea>
+            </div>
+            <button type="submit"
+              class="w-full rounded-xl bg-primary text-white font-display font-semibold py-3.5 shadow-soft hover:bg-primary-dark hover:shadow-lift transition-all">
+              Submit Enquiry
+            </button>
+          </form>
+
+          <div class="flex items-center gap-3 mt-6 pt-6 border-t border-slate-200/70">
+            <span class="stars font-display text-sm">★★★★★</span>
+            <span class="text-xs font-display font-semibold text-ink/60">Trusted by 500+ Happy Families</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== TRUST BAR ===================== -->
+<section class="relative z-10 -mt-10 md:-mt-14 px-5 md:px-8">
+
+  <div class="max-w-7xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
+    <div class="reveal lift-card bg-white rounded-2xl shadow-card p-6 text-center">
+      <span class="icon-badge w-11 h-11 rounded-2xl bg-primary/10 text-xl flex items-center justify-center mx-auto">👨‍👩‍👧</span>
+      <p class="font-display font-bold text-2xl text-primary mt-3">500+</p>
+      <p class="text-xs font-display font-semibold text-ink/60 mt-1">Happy Families</p>
+    </div>
+    <div class="reveal lift-card bg-white rounded-2xl shadow-card p-6 text-center">
+      <span class="icon-badge w-11 h-11 rounded-2xl bg-accent/20 text-xl flex items-center justify-center mx-auto">✅</span>
+      <p class="font-display font-bold text-2xl text-primary mt-3">100%</p>
+      <p class="text-xs font-display font-semibold text-ink/60 mt-1">Verified Caregivers</p>
+    </div>
+    <div class="reveal lift-card bg-white rounded-2xl shadow-card p-6 text-center">
+      <span class="icon-badge w-11 h-11 rounded-2xl bg-secondary/25 text-xl flex items-center justify-center mx-auto">⏰</span>
+      <p class="font-display font-bold text-2xl text-primary mt-3">24×7</p>
+      <p class="text-xs font-display font-semibold text-ink/60 mt-1">Support</p>
+    </div>
+    <div class="reveal lift-card bg-white rounded-2xl shadow-card p-6 text-center">
+      <span class="icon-badge w-11 h-11 rounded-2xl bg-primary/10 text-xl flex items-center justify-center mx-auto">🛡️</span>
+      <p class="font-display font-bold text-2xl text-primary mt-3">Police</p>
+      <p class="text-xs font-display font-semibold text-ink/60 mt-1">Background Verified Staff</p>
+    </div>
+  </div>
+      <img src="https://wordpress.vecurosoft.com/knirpse/wp-content/uploads/2022/01/dog-2.png" alt="">
+</section>
+
+<!-- ===================== ABOUT ===================== -->
+<section id="about" class="py-24 md:py-32">
+    <img src="https://wordpress.vecurosoft.com/knirpse/wp-content/uploads/2022/01/rainbow-cloud.png" alt="">
+  <div class="max-w-7xl mx-auto px-5 md:px-8 grid lg:grid-cols-2 gap-14 items-center">
+    <div class="reveal relative">
+      <div class="absolute -inset-3 bg-gradient-to-tr from-secondary/30 to-accent/30 rounded-4xl blur-xl"></div>
+      <img src="https://images.unsplash.com/photo-1560707854-fb9a10eeaace?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+        alt="Professional nanny gently caring for a baby at home"
+        class="blob-img relative shadow-card w-full h-[420px] object-cover" />
+      <div class="absolute -bottom-6 -right-4 sm:-right-8 bg-white rounded-2xl shadow-lift p-4 flex items-center gap-3 reveal">
+        <span class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center text-primary text-lg">✓</span>
+        <div>
+          <p class="font-display font-bold text-sm">Verified &amp; Trained</p>
+          <p class="text-xs text-ink/50">Every caregiver, every time</p>
+        </div>
+      </div>
+    </div>
+    <div class="reveal">
+      <span class="eyebrow text-primary font-display font-semibold text-sm tracking-wide uppercase">About Tiny Steps Care</span>
+      <h2 class="font-display font-bold text-3xl sm:text-4xl mt-3 leading-tight">Care that feels like family, delivered with professional discipline</h2>
+      <p class="text-ink/70 mt-5 leading-relaxed">
+        We built Tiny Steps Care because finding a caregiver you truly trust shouldn't be a gamble. Every nanny in our network is personally interviewed, background verified, and trained in modern infant and child care practices before they ever step into your home.
+      </p>
+      <div class="grid sm:grid-cols-2 gap-5 mt-8">
+        <div class="flex items-start gap-3">
+          <span class="w-9 h-9 rounded-xl bg-mist flex items-center justify-center text-primary shrink-0">🍼</span>
+          <div>
+            <p class="font-display font-semibold text-sm">Professional Baby Care</p>
+            <p class="text-xs text-ink/60 mt-1">Trained in feeding, sleep &amp; developmental milestones</p>
+          </div>
+        </div>
+        <div class="flex items-start gap-3">
+          <span class="w-9 h-9 rounded-xl bg-mist flex items-center justify-center text-primary shrink-0">🏠</span>
+          <div>
+            <p class="font-display font-semibold text-sm">Home Nanny Services</p>
+            <p class="text-xs text-ink/60 mt-1">Full-time, part-time and night care, on your schedule</p>
+          </div>
+        </div>
+        <div class="flex items-start gap-3">
+          <span class="w-9 h-9 rounded-xl bg-mist flex items-center justify-center text-primary shrink-0">🎓</span>
+          <div>
+            <p class="font-display font-semibold text-sm">Experienced Caregivers</p>
+            <p class="text-xs text-ink/60 mt-1">Years of hands-on newborn &amp; child care experience</p>
+          </div>
+        </div>
+        <div class="flex items-start gap-3">
+          <span class="w-9 h-9 rounded-xl bg-mist flex items-center justify-center text-primary shrink-0">🧼</span>
+          <div>
+            <p class="font-display font-semibold text-sm">Safe &amp; Hygienic Practices</p>
+            <p class="text-xs text-ink/60 mt-1">Strict hygiene &amp; safety protocols, always followed</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="flex">
+      <img src="https://wordpress.vecurosoft.com/knirpse/wp-content/uploads/2022/01/butterfly-4.png" alt="">
+  </div>
+</section>
+
+<!-- ===================== SERVICES ===================== -->
+<section id="services" class="py-24 md:py-32 bg-mist/60">
+    <img src="https://wordpress.vecurosoft.com/knirpse/wp-content/uploads/2023/12/paret.png" alt="">
+  <div class="max-w-7xl mx-auto px-5 md:px-8">
+    
+    <div class="text-center max-w-2xl mx-auto reveal">
+      <span class="eyebrow text-primary font-display font-semibold text-sm tracking-wide uppercase">Our Services</span>
+      <h2 class="font-display font-bold text-3xl sm:text-4xl mt-3">Care designed around your family's needs</h2>
+      <p class="text-ink/70 mt-4">From newborn essentials to overnight support, choose the care that fits your household.</p>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-14">
+      <div class="reveal lift-card relative bg-white rounded-3xl shadow-card p-8">
+        <span class="absolute top-6 right-7 font-display text-xs font-bold text-ink/15">01</span>
+        <span class="icon-badge w-14 h-14 rounded-2xl bg-primary/10 flex items-center justify-center text-2xl">👶</span>
+        <h3 class="font-display font-bold text-lg mt-5">Infant Care</h3>
+        <p class="text-sm text-ink/60 mt-2 leading-relaxed">Gentle, attentive care for infants covering feeding, naps and daily routines.</p>
+      </div>
+      <div class="reveal lift-card relative bg-white rounded-3xl shadow-card p-8">
+        <span class="absolute top-6 right-7 font-display text-xs font-bold text-ink/15">02</span>
+        <span class="icon-badge w-14 h-14 rounded-2xl bg-accent/20 flex items-center justify-center text-2xl">🍼</span>
+        <h3 class="font-display font-bold text-lg mt-5">Newborn Care</h3>
+        <p class="text-sm text-ink/60 mt-2 leading-relaxed">Specialist support for the first weeks, from soothing techniques to feeding schedules.</p>
+      </div>
+      <div class="reveal lift-card relative bg-white rounded-3xl shadow-card p-8">
+        <span class="absolute top-6 right-7 font-display text-xs font-bold text-ink/15">03</span>
+        <span class="icon-badge w-14 h-14 rounded-2xl bg-secondary/30 flex items-center justify-center text-2xl">🏡</span>
+        <h3 class="font-display font-bold text-lg mt-5">Full Time Nanny</h3>
+        <p class="text-sm text-ink/60 mt-2 leading-relaxed">A dedicated, live-in or daily caregiver fully integrated into your family's routine.</p>
+      </div>
+      <div class="reveal lift-card relative bg-white rounded-3xl shadow-card p-8">
+        <span class="absolute top-6 right-7 font-display text-xs font-bold text-ink/15">04</span>
+        <span class="icon-badge w-14 h-14 rounded-2xl bg-primary/10 flex items-center justify-center text-2xl">⏱️</span>
+        <h3 class="font-display font-bold text-lg mt-5">Part Time Nanny</h3>
+        <p class="text-sm text-ink/60 mt-2 leading-relaxed">Flexible hourly or half-day support that fits around your work and errands.</p>
+      </div>
+      <div class="reveal lift-card relative bg-white rounded-3xl shadow-card p-8">
+        <span class="absolute top-6 right-7 font-display text-xs font-bold text-ink/15">05</span>
+        <span class="icon-badge w-14 h-14 rounded-2xl bg-accent/20 flex items-center justify-center text-2xl">🧒</span>
+        <h3 class="font-display font-bold text-lg mt-5">Elder Child Care</h3>
+        <p class="text-sm text-ink/60 mt-2 leading-relaxed">Homework help, activities and supervision for growing children after school.</p>
+      </div>
+      <div class="reveal lift-card relative bg-white rounded-3xl shadow-card p-8">
+        <span class="absolute top-6 right-7 font-display text-xs font-bold text-ink/15">06</span>
+        <span class="icon-badge w-14 h-14 rounded-2xl bg-secondary/30 flex items-center justify-center text-2xl">🌙</span>
+        <h3 class="font-display font-bold text-lg mt-5">Night Care</h3>
+        <p class="text-sm text-ink/60 mt-2 leading-relaxed">Overnight caregivers so parents can rest while your baby is looked after.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== WHY CHOOSE US ===================== -->
+<section id="why" class="py-24 md:py-32">
+    <div class="flex justify-center items-center">
+
+        <img src="https://wordpress.vecurosoft.com/knirpse/wp-content/uploads/2023/12/service-sun.png" alt="">
+    </div>
+  <div class="max-w-7xl mx-auto px-5 md:px-8 grid lg:grid-cols-2 gap-14 items-center">
+    <div class="reveal">
+      <span class="eyebrow text-primary font-display font-semibold text-sm tracking-wide uppercase">Why Choose Us</span>
+      <h2 class="font-display font-bold text-3xl sm:text-4xl mt-3 leading-tight">Peace of mind, built into every visit</h2>
+      <p class="text-ink/70 mt-5 leading-relaxed">
+        We hold ourselves to a higher standard so you never have to second-guess who's caring for your child.
+      </p>
+      <img src="https://images.unsplash.com/photo-1581952976057-3a95405e28b0?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+        alt="Caregiver playing joyfully with a child"
+        class="blob-img-alt shadow-card w-full h-72 object-cover mt-8" />
+    </div>
+    <div class="grid sm:grid-cols-2 gap-5">
+      <div class="reveal lift-card bg-white rounded-2xl shadow-card p-6">
+        <span class="icon-badge w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center text-primary">🛡️</span>
+        <h3 class="font-display font-semibold text-sm mt-4">Police Verified Staff</h3>
+        <p class="text-xs text-ink/60 mt-1.5">Every hire is background checked before deployment.</p>
+      </div>
+      <div class="reveal lift-card bg-white rounded-2xl shadow-card p-6">
+        <span class="icon-badge w-10 h-10 rounded-xl bg-accent/20 flex items-center justify-center text-primary">🎗️</span>
+        <h3 class="font-display font-semibold text-sm mt-4">Experienced Professionals</h3>
+        <p class="text-xs text-ink/60 mt-1.5">Years of hands-on childcare expertise, not guesswork.</p>
+      </div>
+      <div class="reveal lift-card bg-white rounded-2xl shadow-card p-6">
+        <span class="icon-badge w-10 h-10 rounded-xl bg-secondary/30 flex items-center justify-center text-primary">💳</span>
+        <h3 class="font-display font-semibold text-sm mt-4">Affordable Pricing</h3>
+        <p class="text-xs text-ink/60 mt-1.5">Transparent packages with no hidden costs.</p>
+      </div>
+      <div class="reveal lift-card bg-white rounded-2xl shadow-card p-6">
+        <span class="icon-badge w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center text-primary">🚑</span>
+        <h3 class="font-display font-semibold text-sm mt-4">Medical Emergency Support</h3>
+        <p class="text-xs text-ink/60 mt-1.5">Rapid response protocols for unexpected situations.</p>
+      </div>
+      <div class="reveal lift-card bg-white rounded-2xl shadow-card p-6">
+        <span class="icon-badge w-10 h-10 rounded-xl bg-accent/20 flex items-center justify-center text-primary">🗓️</span>
+        <h3 class="font-display font-semibold text-sm mt-4">Flexible Timing</h3>
+        <p class="text-xs text-ink/60 mt-1.5">Full-time, part-time or night shifts, your choice.</p>
+      </div>
+      <div class="reveal lift-card bg-white rounded-2xl shadow-card p-6">
+        <span class="icon-badge w-10 h-10 rounded-xl bg-secondary/30 flex items-center justify-center text-primary">💝</span>
+        <h3 class="font-display font-semibold text-sm mt-4">Personalized Care</h3>
+        <p class="text-xs text-ink/60 mt-1.5">Every plan matched to your child's exact needs.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== PROCESS ===================== -->
+<section id="process" class="py-24 md:py-32 bg-mist/60">
+    <div class="flex justify-end">
+
+        <img src="https://wordpress.vecurosoft.com/knirpse/wp-content/uploads/2022/02/car-slider.svg" alt="">
+    </div>
+  <div class="max-w-7xl mx-auto px-5 md:px-8">
+    <div class="text-center max-w-2xl mx-auto reveal">
+      <span class="eyebrow text-primary font-display font-semibold text-sm tracking-wide uppercase">How It Works</span>
+      <h2 class="font-display font-bold text-3xl sm:text-4xl mt-3">From enquiry to care, in four simple steps</h2>
+    </div>
+
+    <div class="relative mt-16 grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+      <div class="hidden lg:block absolute top-7 left-[12%] right-[12%] h-0.5 bg-gradient-to-r from-primary/20 via-primary to-primary/20"></div>
+
+      <div class="reveal relative text-center">
+        <div class="w-14 h-14 rounded-full bg-primary text-white font-display font-bold flex items-center justify-center mx-auto shadow-soft relative z-10">1</div>
+        <h3 class="font-display font-semibold text-base mt-5">Contact Us</h3>
+        <p class="text-xs text-ink/60 mt-2 max-w-[220px] mx-auto">Reach out via form, call or WhatsApp.</p>
+      </div>
+      <div class="reveal relative text-center">
+        <div class="w-14 h-14 rounded-full bg-primary text-white font-display font-bold flex items-center justify-center mx-auto shadow-soft relative z-10">2</div>
+        <h3 class="font-display font-semibold text-base mt-5">Consultation</h3>
+        <p class="text-xs text-ink/60 mt-2 max-w-[220px] mx-auto">We understand your family's exact needs.</p>
+      </div>
+      <div class="reveal relative text-center">
+        <div class="w-14 h-14 rounded-full bg-primary text-white font-display font-bold flex items-center justify-center mx-auto shadow-soft relative z-10">3</div>
+        <h3 class="font-display font-semibold text-base mt-5">Caregiver Selection</h3>
+        <p class="text-xs text-ink/60 mt-2 max-w-[220px] mx-auto">We match you with a verified, trained nanny.</p>
+      </div>
+      <div class="reveal relative text-center">
+        <div class="w-14 h-14 rounded-full bg-primary text-white font-display font-bold flex items-center justify-center mx-auto shadow-soft relative z-10">4</div>
+        <h3 class="font-display font-semibold text-base mt-5">Service Starts</h3>
+        <p class="text-xs text-ink/60 mt-2 max-w-[220px] mx-auto">Your caregiver begins, with ongoing support.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== TESTIMONIALS ===================== -->
+<section id="testimonials" class="py-24 md:py-32">
+    <div class="flex justify-end">
+        <img src="https://wordpress.vecurosoft.com/knirpse/wp-content/uploads/2022/01/halicopter.png" alt="">
+    </div>
+  <div class="max-w-7xl mx-auto px-5 md:px-8">
+    <div class="text-center max-w-2xl mx-auto reveal">
+      <span class="eyebrow text-primary font-display font-semibold text-sm tracking-wide uppercase">Testimonials</span>
+      <h2 class="font-display font-bold text-3xl sm:text-4xl mt-3">Loved by the families we've served</h2>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-6 mt-14">
+      <div class="reveal lift-card relative bg-white rounded-3xl shadow-card p-7 pt-9 overflow-hidden">
+        <span class="absolute top-0 left-0 right-0 h-1.5 bg-primary"></span>
+        <span class="quote-mark absolute top-3 right-5 text-5xl text-primary/10 font-bold select-none">”</span>
+        <div class="flex items-center gap-3">
+          <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=100&auto=format&fit=crop&q=80" alt="Portrait of Ananya Sharma" class="w-12 h-12 rounded-full object-cover ring-2 ring-primary/20" />
+          <div>
+            <p class="font-display font-semibold text-sm">Ananya Sharma</p>
+            <p class="stars text-xs">★★★★★</p>
+          </div>
+        </div>
+        <p class="text-sm text-ink/70 mt-4 leading-relaxed relative">Our night nanny has been an absolute blessing during the newborn phase. Punctual, gentle and so experienced.</p>
+      </div>
+      <div class="reveal lift-card relative bg-white rounded-3xl shadow-card p-7 pt-9 overflow-hidden">
+        <span class="absolute top-0 left-0 right-0 h-1.5 bg-accent"></span>
+        <span class="quote-mark absolute top-3 right-5 text-5xl text-accent/40 font-bold select-none">”</span>
+        <div class="flex items-center gap-3">
+          <img src="https://images.unsplash.com/photo-1590212151175-e58edd96185b?w=100&auto=format&fit=crop&q=80" alt="Portrait of Rohit Malhotra" class="w-12 h-12 rounded-full object-cover ring-2 ring-accent/40" />
+          <div>
+            <p class="font-display font-semibold text-sm">Rohit Malhotra</p>
+            <p class="stars text-xs">★★★★★</p>
+          </div>
+        </div>
+        <p class="text-sm text-ink/70 mt-4 leading-relaxed relative">The verification process gave us real confidence. Our part-time nanny is warm, reliable, and great with our son.</p>
+      </div>
+      <div class="reveal lift-card relative bg-white rounded-3xl shadow-card p-7 pt-9 overflow-hidden">
+        <span class="absolute top-0 left-0 right-0 h-1.5 bg-secondary"></span>
+        <span class="quote-mark absolute top-3 right-5 text-5xl text-secondary/50 font-bold select-none">”</span>
+        <div class="flex items-center gap-3">
+          <img src="https://images.unsplash.com/photo-1622290291165-b17c3e73bff8?w=100&auto=format&fit=crop&q=80" alt="Portrait of Priya Nair" class="w-12 h-12 rounded-full object-cover ring-2 ring-secondary/50" />
+          <div>
+            <p class="font-display font-semibold text-sm">Priya Nair</p>
+            <p class="stars text-xs">★★★★★</p>
+          </div>
+        </div>
+        <p class="text-sm text-ink/70 mt-4 leading-relaxed relative">From the free consultation to onboarding, everything felt professional and caring. Highly recommend Tiny Steps Care.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FAQ ===================== -->
+<section id="faq" class="py-24 md:py-32 bg-mist/60">
+  <div class="max-w-4xl mx-auto px-5 md:px-8">
+    <div class="text-center reveal">
+      <span class="eyebrow text-primary font-display font-semibold text-sm tracking-wide uppercase">FAQ</span>
+      <h2 class="font-display font-bold text-3xl sm:text-4xl mt-3">Questions parents ask us</h2>
+    </div>
+
+    <div class="mt-12 space-y-4" id="accordion">
+      <div class="reveal bg-white rounded-2xl shadow-card overflow-hidden">
+        <button class="acc-btn w-full flex items-center justify-between text-left px-6 py-5 font-display font-semibold text-sm" aria-expanded="false">
+          Are nannies verified?
+          <svg class="chev w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <div class="acc-panel px-6">
+          <p class="text-sm text-ink/60 pb-5">Yes. Every caregiver undergoes police background verification, in-person interviews and skills assessment before joining our network.</p>
+        </div>
+      </div>
+      <div class="reveal bg-white rounded-2xl shadow-card overflow-hidden">
+        <button class="acc-btn w-full flex items-center justify-between text-left px-6 py-5 font-display font-semibold text-sm" aria-expanded="false">
+          Can I hire part-time?
+          <svg class="chev w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <div class="acc-panel px-6">
+          <p class="text-sm text-ink/60 pb-5">Absolutely. We offer flexible part-time, full-time and night-care packages tailored to your family's schedule.</p>
+        </div>
+      </div>
+      <div class="reveal bg-white rounded-2xl shadow-card overflow-hidden">
+        <button class="acc-btn w-full flex items-center justify-between text-left px-6 py-5 font-display font-semibold text-sm" aria-expanded="false">
+          How quickly can service start?
+          <svg class="chev w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <div class="acc-panel px-6">
+          <p class="text-sm text-ink/60 pb-5">In most cities we can arrange a consultation and match you with a caregiver within 24 to 48 hours.</p>
+        </div>
+      </div>
+      <div class="reveal bg-white rounded-2xl shadow-card overflow-hidden">
+        <button class="acc-btn w-full flex items-center justify-between text-left px-6 py-5 font-display font-semibold text-sm" aria-expanded="false">
+          Are caregivers experienced?
+          <svg class="chev w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <div class="acc-panel px-6">
+          <p class="text-sm text-ink/60 pb-5">Yes, our caregivers average several years of hands-on infant and child care experience, and complete ongoing training.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FINAL CTA ===================== -->
+<section class="relative py-20 md:py-24 overflow-hidden">
+  <div class="absolute inset-0 bg-gradient-to-br from-primary to-primary-dark"></div>
+  <div class="blob w-[300px] h-[300px] bg-white/10 -top-10 left-10"></div>
+  <div class="blob w-[260px] h-[260px] bg-white/10 bottom-0 right-10"></div>
+  <div class="dot-grid-light absolute inset-0 opacity-50"></div>
+  <div class="relative z-10 max-w-4xl mx-auto px-5 md:px-8 text-center reveal">
+    <h2 class="font-display font-bold text-3xl sm:text-4xl text-white">Need a Trusted Baby Care Expert?</h2>
+    <p class="text-white/85 mt-4 text-lg">Book Your Free Consultation Today</p>
+    <div class="flex flex-wrap items-center justify-center gap-4 mt-8">
+      <a href="tel:+919999999999" class="inline-flex items-center gap-2 rounded-full bg-white text-primary-dark font-display font-semibold px-7 py-3.5 shadow-lift hover:-translate-y-0.5 transition-all">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        Call Now
+      </a>
+      <a href="https://wa.me/919999999999" target="_blank" rel="noopener" class="inline-flex items-center gap-2 rounded-full bg-white/15 text-white border border-white/40 font-display font-semibold px-7 py-3.5 hover:bg-white/25 transition-all">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.52 3.48A11.9 11.9 0 0 0 12.06 0C5.5 0 .17 5.33.17 11.9c0 2.1.55 4.14 1.6 5.94L0 24l6.32-1.65a11.9 11.9 0 0 0 5.73 1.46h.01c6.56 0 11.89-5.33 11.89-11.9 0-3.18-1.24-6.17-3.43-8.43ZM12.06 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.75.98 1-3.66-.24-.38a9.86 9.86 0 0 1-1.5-5.25c0-5.46 4.45-9.9 9.9-9.9 2.64 0 5.13 1.03 6.99 2.9a9.83 9.83 0 0 1 2.9 7c0 5.46-4.45 9.9-9.9 9.9Z"/></svg>
+        WhatsApp
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="bg-ink text-white/70 py-16">
+  <div class="max-w-7xl mx-auto px-5 md:px-8 grid sm:grid-cols-2 lg:grid-cols-4 gap-10">
+    <div>
+      <div class="flex items-center gap-2">
+        <span class="w-9 h-9 rounded-xl bg-gradient-to-br from-primary to-secondary flex items-center justify-center">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M12 21s-7.5-4.35-10-9C.5 7.5 3 3 7 3c2.2 0 3.6 1.2 5 3 1.4-1.8 2.8-3 5-3 4 0 6.5 4.5 5 9-2.5 4.65-10 9-10 9Z" fill="white"/></svg>
+        </span>
+        <span class="font-display font-bold text-white">Tiny Steps Care</span>
+      </div>
+      <p class="text-sm mt-4 leading-relaxed max-w-xs">Verified, trained and trusted baby care &amp; nanny services at your doorstep.</p>
+    </div>
+    <div>
+      <h4 class="font-display font-semibold text-white text-sm mb-4">Quick Links</h4>
+      <ul class="space-y-2.5 text-sm">
+        <li><a href="#about" class="hover:text-white transition">About</a></li>
+        <li><a href="#services" class="hover:text-white transition">Services</a></li>
+        <li><a href="#why" class="hover:text-white transition">Why Us</a></li>
+        <li><a href="#faq" class="hover:text-white transition">FAQ</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 class="font-display font-semibold text-white text-sm mb-4">Services</h4>
+      <ul class="space-y-2.5 text-sm">
+        <li>Infant Care</li>
+        <li>Newborn Care</li>
+        <li>Full &amp; Part Time Nanny</li>
+        <li>Night Care</li>
+      </ul>
+    </div>
+    <div>
+      <h4 class="font-display font-semibold text-white text-sm mb-4">Contact</h4>
+      <ul class="space-y-2.5 text-sm">
+        <li>📞 +91 99713 35134</li>
+        <li>📞 +91 9560476583</li>
+        <li>📞 +91 9555471699</li>
+        <li>📞 +91 8076194438</li>
+        <li>✉️ 
+thebabycareservice@gmail.com</li>
+        <li>📍74, ground floor Arjun nagar safdarjung enclave near Sukhmani hospital 110029</li>
+      </ul>
+    </div>
+  </div>
+  <div class="max-w-7xl mx-auto px-5 md:px-8 mt-12 pt-6 border-t border-white/10 text-xs text-white/40">
+    &copy; <span id="year"></span> Tiny Steps Care. All rights reserved.
+  </div>
+</footer>
+
+<!-- ===================== FLOATING BUTTONS ===================== -->
+<a href="https://wa.me/919999999999" target="_blank" rel="noopener"
+  class="pulse-ring fixed left-5 bottom-6 z-50 w-14 h-14 rounded-full bg-[#25D366] flex items-center justify-center shadow-lift hover:scale-110 transition-transform">
+  <!-- <svg width="26" height="26" viewBox="0 0 24 24" fill="white"><path d="M20.52 3.48A11.9 11.9 0 0 0 12.06 0C5.5 0 .17 5.33.17 11.9c0 2.1.55 4.14 1.6 5.94L0 24l6.32-1.65a11.9 11.9 0 0 0 5.73 1.46h.01c6.56 0 11.89-5.33 11.89-11.9 0-3.18-1.24-6.17-3.43-8.43ZM12.06 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.75.98 1-3.66-.24-.38a9.86 9.86 0 0 1-1.5-5.25c0-5.46 4.45-9.9 9.9-9.9 2.64 0 5.13 1.03 6.99 2.9a9.83 9.83 0 0 1 2.9 7c0 5.46-4.45 9.9-9.9 9.9Z"/></svg> -->
+   <img class="rounded-full" src="https://img.magnific.com/premium-vector/vector-whatsapp-social-media-logo_1093524-447.jpg?semt=ais_hybrid&w=740&q=80" alt="">
+</a>
+<a href="tel:+919999999999"
+  class="pulse-ring fixed right-5 bottom-6 z-50 w-14 h-14 rounded-full bg-primary flex items-center justify-center shadow-lift hover:scale-110 transition-transform">
+  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+</a>
+
+<script>
+  // Year
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Reveal on scroll
+  const revealEls = document.querySelectorAll('.reveal');
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('in');
+        io.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  revealEls.forEach(el => io.observe(el));
+
+  // Mobile hamburger menu
+  const menuBtn   = document.getElementById('menuBtn');
+  const mobileMenu = document.getElementById('mobileMenu');
+  const iconOpen  = document.getElementById('iconOpen');
+  const iconClose = document.getElementById('iconClose');
+
+  function openMenu() {
+    mobileMenu.classList.remove('hidden');
+    iconOpen.classList.add('hidden');
+    iconClose.classList.remove('hidden');
+    menuBtn.setAttribute('aria-expanded', 'true');
+  }
+  function closeMenu() {
+    mobileMenu.classList.add('hidden');
+    iconOpen.classList.remove('hidden');
+    iconClose.classList.add('hidden');
+    menuBtn.setAttribute('aria-expanded', 'false');
+  }
+
+  menuBtn.addEventListener('click', () => {
+    mobileMenu.classList.contains('hidden') ? openMenu() : closeMenu();
+  });
+
+  document.querySelectorAll('.mobile-nav-link').forEach(link => {
+    link.addEventListener('click', closeMenu);
+  });
+
+  window.addEventListener('resize', () => {
+    if (window.innerWidth >= 1024) closeMenu();
+  });
+
+  // FAQ accordion
+  document.querySelectorAll('.acc-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const panel = btn.nextElementSibling;
+      const isOpen = btn.getAttribute('aria-expanded') === 'true';
+
+      document.querySelectorAll('.acc-btn').forEach(b => {
+        b.setAttribute('aria-expanded', 'false');
+        b.nextElementSibling.style.maxHeight = null;
+      });
+
+      if (!isOpen) {
+        btn.setAttribute('aria-expanded', 'true');
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      }
+    });
+  });
+
+  // Smooth scroll for nav anchors
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', function(e) {
+      const id = this.getAttribute('href');
+      if (id.length > 1) {
+        const target = document.querySelector(id);
+        if (target) {
+          e.preventDefault();
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      }
+    });
+  });
+</script>
+</body>
+</html>
